@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Emberfall — Survive the Wilds</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <div id="craft-panel" class="hidden">
+      <h2>⚒ CRAFT &amp; BUILD</h2>
+      <p class="craft-sub">Click a recipe or press its number key</p>
+      <div id="craft-list"></div>
+    </div>
+
+    <div id="overlay">
+      <h1 id="overlay-title">EMBERFALL</h1>
+      <p id="overlay-sub">Survive the Wilds — 5 days on a wild island</p>
+      <p id="overlay-text"></p>
+      <p id="overlay-stats"></p>
+      <button id="btn-main" type="button">▶ START SURVIVING</button>
+      <p class="hint">Move: <b>WASD / arrows</b> &nbsp;·&nbsp; Sprint: <b>Shift</b> &nbsp;·&nbsp; Sneak past wolves: <b>C</b> &nbsp;·&nbsp; Gather: hold <b>E</b> or mouse &nbsp;·&nbsp; Attack: <b>Space</b> or click</p>
+      <p class="hint">Eat: <b>Q</b> &nbsp;·&nbsp; Bandage: <b>B</b> &nbsp;·&nbsp; Feed fire: <b>F</b> &nbsp;·&nbsp; Torch: <b>T</b> &nbsp;·&nbsp; Craft: <b>1–9</b> &nbsp;·&nbsp; Pause: <b>P</b> &nbsp;·&nbsp; Sound: <b>M</b> &nbsp;·&nbsp; Restart: <b>R</b></p>
+      <p class="hint small">Gather wood, stone, fiber and berries. Build a campfire before nightfall — wolves hunt in the dark, and the cold bites. Cook meat, raise walls and a shelter, then light a signal fire to call rescue.</p>
+      <p id="best-line" class="hint"></p>
+    </div>
+
+    <button id="btn-mute" type="button" aria-label="Toggle sound">🔊</button>
+    <div id="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
